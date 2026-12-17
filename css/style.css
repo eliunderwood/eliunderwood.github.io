@@ -363,14 +363,24 @@ article.pub:nth-of-type(odd) { background: var(--highlight); }
 }
 /* phones: stack */
 @media (max-width: 560px) {
-  .intro-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  .portrait { order: -1; }
-  .portrait img, .portrait.is-placeholder .ph-portrait { width: 140px; height: 140px; }
-  .intro h1 { font-size: 26px; }
-  .pub, .pub.compact { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-  .pub.compact .thumb { display: none; }
-  .pub { margin: 0 -12px; padding: 12px; }
-  .thumb { max-width: 340px; }
+  /* name beside a small portrait, bio full width below */
+  .intro-grid {
+    grid-template-columns: minmax(0, 1fr) 96px;
+    grid-template-areas: "name photo" "bio bio" "contact contact";
+    column-gap: 16px; row-gap: 0;
+  }
+  .intro-grid > div { display: contents; }
+  .intro h1 { grid-area: name; align-self: center; font-size: 26px; margin: 0; }
+  .portrait { grid-area: photo; margin: 0 0 16px; }
+  .portrait img, .portrait.is-placeholder .ph-portrait { width: 96px; height: 96px; }
+  .bio { grid-area: bio; }
+  .contact { grid-area: contact; }
+  /* publications keep the thumbnail beside the text */
+  :root { --thumb: 112px; }
+  .pub, .pub.compact { grid-template-columns: var(--thumb) minmax(0, 1fr); gap: 12px; }
+  .pub { margin: 0 -12px; padding: 12px; font-size: 14px; }
+  .pub-title { font-size: 14.5px; }
+  .section-head .aside { white-space: nowrap; font-size: 12.5px; }
   .news { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
   .news dd { margin-bottom: 10px; }
   .news-toggle { margin-left: 0; }
