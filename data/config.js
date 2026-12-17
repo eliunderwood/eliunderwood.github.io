@@ -32,7 +32,7 @@ window.SITE = {
     `During my time as an undergraduate, I've been fortunate to work with:`,
     [
       `Prof. {Leslie Collins}'s {Applied Machine Learning Lab} at Duke, on label-efficient learning for synthetic aperture radar.`,
-      `Prof. {Ramesh Raskar}'s {Camera Culture Group} at the {MIT Media Lab}, on generative 3D scene reconstruction from a single view using video diffusion and two-bounce LiDAR.`,
+      `Prof. {Ramesh Raskar}'s {Camera Culture Group} at the {MIT Media Lab}, on generative 3D scene reconstruction from a single viewpoint using video diffusion and two-bounce LiDAR.`,
       `Prof. {Matias Di Martino} in the {Brain Stimulation Engineering Lab} at Duke, on joint alignment and reconstruction of incomplete point clouds using 3D morphable models.`,
       `Dr. {Marc Bosch} in the {Intelligent Systems Center} at {Johns Hopkins University Applied Physics Laboratory}, on perceptual similarity for remote sensing imagery using large-scale pretrained model priors.`,
     ],
