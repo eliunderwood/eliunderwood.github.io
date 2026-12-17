@@ -354,8 +354,15 @@ article.pub:nth-of-type(odd) { background: var(--highlight); }
 
 /* ---------- Responsive ---------- */
 
-@media (max-width: 760px) {
-  :root { --pad: 20px; }
+/* half-width windows keep the desktop layout, just narrower */
+@media (max-width: 900px) {
+  :root { --pad: 20px; --thumb: 180px; }
+  .intro-grid { grid-template-columns: minmax(0, 1fr) 160px; gap: 28px; }
+  .portrait img, .portrait.is-placeholder .ph-portrait { width: 160px; height: 160px; }
+  .pub, .pub.compact { gap: 18px; }
+}
+/* phones: stack */
+@media (max-width: 560px) {
   .intro-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .portrait { order: -1; }
   .portrait img, .portrait.is-placeholder .ph-portrait { width: 140px; height: 140px; }
@@ -363,7 +370,7 @@ article.pub:nth-of-type(odd) { background: var(--highlight); }
   .pub, .pub.compact { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .pub.compact .thumb { display: none; }
   .pub { margin: 0 -12px; padding: 12px; }
-  .thumb { max-width: 420px; }
+  .thumb { max-width: 340px; }
   .news { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
   .news dd { margin-bottom: 10px; }
   .news-toggle { margin-left: 0; }
