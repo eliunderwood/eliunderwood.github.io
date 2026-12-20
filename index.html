@@ -54,12 +54,8 @@
       <div class="intro-grid">
         <div>
           <h1 id="name">Eli Underwood</h1>
-          <div class="bio" id="bio">
-            <noscript>
-              <p>I'm a senior at Duke University studying electrical engineering and computer science with a concentration in machine learning. My research interests lie in computer vision, particularly 3D reconstruction, generative modeling, and visual perception across diverse sensing modalities.</p>
-            </noscript>
-          </div>
-          <ul class="contact" id="contact" aria-label="Links"></ul>
+          <div class="bio" id="bio"><p>I'm a senior at <a href="https://www.duke.edu/">Duke University</a> studying electrical engineering and computer science with a concentration in machine learning. My research interests lie in computer vision, particularly 3D reconstruction, generative modeling, and visual perception across diverse sensing modalities. I'm especially interested in combining learned priors from large-scale pretrained models with physical measurements and geometric constraints to enable new capabilities in reconstruction and perception.</p><p>During my time as an undergraduate, I've been fortunate to work with:</p><ul class="bio-list"><li>Prof. <a href="https://ece.duke.edu/people/leslie-collins/">Leslie Collins</a>'s <a href="https://amll.pratt.duke.edu/">Applied Machine Learning Lab</a> at Duke, on label-efficient learning for synthetic aperture radar.</li><li>Prof. <a href="https://www.media.mit.edu/people/raskar/overview/">Ramesh Raskar</a>'s <a href="https://www.media.mit.edu/groups/camera-culture/overview/">Camera Culture Group</a> at the <a href="https://www.media.mit.edu/">MIT Media Lab</a>, on generative 3D scene reconstruction from a single viewpoint using video diffusion and two-bounce LiDAR.</li><li>Prof. <a href="https://matiasdm.github.io/">Matias Di Martino</a> in the <a href="https://sites.google.com/view/bsel/research">Brain Stimulation Engineering Lab</a> at Duke, on joint alignment and reconstruction of incomplete point clouds using 3D morphable models.</li><li>Dr. <a href="https://scholar.google.com/citations?user=mjlhwZEAAAAJ&amp;hl=en">Marc Bosch</a> in the <a href="https://www.jhuapl.edu/work/labs-and-facilities/intelligent-systems-center">Intelligent Systems Center</a> at <a href="https://www.jhuapl.edu/">Johns Hopkins University Applied Physics Laboratory</a>, on perceptual similarity for remote sensing imagery using large-scale pretrained model priors.</li></ul></div>
+          <ul class="contact" id="contact" aria-label="Links"><li><a href="mailto:eli.underwood@duke.edu"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="1"></rect><path d="M2 3.8l6 4.7 6-4.7"></path></svg>Email</a></li><li><a href="https://scholar.google.com/citations?user=9uhb-OAAAAAJ&amp;hl=en"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 6l7-3.5L15 6 8 9.5z"></path><path d="M4 7.6V11c0 1 1.8 2 4 2s4-1 4-2V7.6"></path></svg>Google Scholar</a></li></ul>
         </div>
         <!-- Portrait: replace assets/portrait/portrait.jpg (square, about 400x400). -->
         <figure class="portrait" oncontextmenu="return false">
@@ -72,9 +68,81 @@
     <section id="publications" aria-labelledby="pubs-h">
       <div class="section-head">
         <h2 id="pubs-h">Publications and Preprints</h2>
-        <span class="aside" id="pub-aside"></span>
+        <span class="aside" id="pub-aside">* Equal contribution</span>
       </div>
-      <div class="pubs" id="pub-list"></div>
+      <div class="pubs" id="pub-list">
+      <article class="pub featured" id="pub-platogrt">
+        <a class="thumb" href="https://platogrt.github.io/" tabindex="-1" aria-hidden="true"><video class="autoplay" muted="" loop="" playsinline="" preload="none" poster="assets/teasers/platogrt.jpg" data-src="assets/teasers/platogrt.mp4" aria-label="Input RGB view of a room with an occluder (left), and our reconstruction orbiting around it in RGB and depth (right), revealing a cow hidden behind the occluder."></video><span class="thumb-label" style="left:0%;top:0%" aria-hidden="true">Input</span><span class="thumb-label" style="left:63.3%;top:0%" aria-hidden="true">Ours</span><span class="thumb-label" style="right:0%;bottom:50.7%" aria-hidden="true">RGB</span><span class="thumb-label" style="right:0%;bottom:0%" aria-hidden="true">Depth</span></a>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://platogrt.github.io/">Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR</a></h3>
+          <p class="pub-authors"><span class="self">Eli Underwood</span><sup>*</sup>, <a href="https://www.tzofi.com/">Tzofi Klinghoffer</a><sup>*</sup>, <a href="https://ece.duke.edu/people/leslie-collins/">Leslie M. Collins</a>, <a href="https://www.media.mit.edu/people/raskar/overview/">Ramesh Raskar</a></p>
+          <p class="pub-venue">arXiv preprint, 2026</p>
+          
+          
+          <p class="pub-links"><a href="https://arxiv.org/abs/2612.20292">Paper</a><a href="https://platogrt.github.io/">Project page</a></p>
+          
+        </div>
+      </article>
+      <article class="pub" id="pub-rigid-morphable">
+        <a class="thumb" href="https://arxiv.org/abs/2610.39161" tabindex="-1" aria-hidden="true"><img src="assets/teasers/rigid-morphable.png" alt="A partial face scan (orange), the morphed template completing the head (blue), and the scan aligned to it." loading="lazy" decoding="async" width="640" height="400"></a>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.39161">Joint Rigid Alignment and Morphable Reconstruction from Partial 3D Face Scans</a></h3>
+          <p class="pub-authors"><span class="self">Eli Underwood</span>, <span>Nicolas Rondan</span>, <a href="https://bme.duke.edu/people/angel-peterchev/">Angel V. Peterchev</a>, <a href="https://matiasdm.github.io/">J. Matias Di Martino</a></p>
+          <p class="pub-venue">arXiv preprint, 2026</p>
+          
+          
+          <p class="pub-links"><a href="https://arxiv.org/abs/2610.39161">Paper</a></p>
+          
+        </div>
+      </article>
+      <article class="pub" id="pub-rspd">
+        <a class="thumb" href="https://arxiv.org/abs/2611.21816" tabindex="-1" aria-hidden="true"><img src="assets/teasers/rspd.jpg" alt="A reference satellite image and a candidate with a tower inserted. Below, a row of seven heatmaps labelled layerwise perceptual distance, one for each RemoteCLIP layer RSPD compares (0, 1, 2, 3, 4, 8 and 9), shows where the two images' features disagree, patch by patch; lines from all seven layers join into a single RSPD score." loading="lazy" decoding="async" width="640" height="400"></a>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.21816">Rethinking Perceptual Similarity for Remote Sensing: Multi-Layer Attention Scoring and Human Preference Benchmarking</a></h3>
+          <p class="pub-authors"><span class="self">Eli Underwood</span>, <a href="https://scholar.google.com/citations?user=mjlhwZEAAAAJ&amp;hl=en">Marc Bosch</a>, <span>Neil Joshi</span>, <span>Jeffrey Wen</span>, <span>Myron Brown</span></p>
+          <p class="pub-venue">IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2027 (accepted)</p>
+          
+          
+          <p class="pub-links"><a href="https://arxiv.org/abs/2611.21816">Paper</a></p>
+          
+        </div>
+      </article>
+      <article class="pub" id="pub-preserving-manifold">
+        <a class="thumb" href="https://arxiv.org/abs/2610.25429" tabindex="-1" aria-hidden="true"><img src="assets/teasers/preserving-manifold.svg" alt="Diagram: a SAR image passes through a frozen CROMA encoder and a residual bridge, class names pass through a frozen CLIP text encoder, and both meet on a shared embedding sphere where image and text points for each class cluster together." loading="lazy" decoding="async" width="640" height="400"></a>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.25429">Preserving the Manifold: Frozen Expert Alignment for Label-Efficient SAR Scene Understanding</a></h3>
+          <p class="pub-authors"><span class="self">Eli Underwood</span>, <span>Taylor McKechnie</span>, <a href="https://ece.duke.edu/people/leslie-collins/">Leslie M. Collins</a></p>
+          <p class="pub-venue">ECCV TerraBytes II Workshop, 2026</p>
+          
+          
+          <p class="pub-links"><a href="https://arxiv.org/abs/2610.25429">Paper</a></p>
+          
+        </div>
+      </article>
+      <article class="pub" id="pub-sar-atr-survey">
+        <a class="thumb" href="https://ieeexplore.ieee.org/abstract/document/11595190" tabindex="-1" aria-hidden="true"><img src="assets/teasers/sar-atr-survey.svg" alt="Masked image modeling on a SAR image: most patches are hidden, an encoder and decoder learn to predict them, and the full image is the target." loading="lazy" decoding="async" width="640" height="400"></a>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/11595190">Data-Efficient Deep Learning for SAR Automatic Target Recognition: A Comprehensive Survey</a></h3>
+          <p class="pub-authors"><span class="self">Eli Underwood</span>, <span>Taylor McKechnie</span>, <a href="https://ece.duke.edu/people/leslie-collins/">Leslie M. Collins</a></p>
+          <p class="pub-venue">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS), 2026</p>
+          
+          
+          <p class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/11595190">Paper</a></p>
+          
+        </div>
+      </article>
+      <article class="pub" id="pub-wpt">
+        <a class="thumb" href="https://ieeexplore.ieee.org/abstract/document/11344946" tabindex="-1" aria-hidden="true"><img src="assets/teasers/wpt.png" alt="Circuit diagram of the proposed wireless power transfer system: an inverter with LCC compensation and switched capacitors drives a transmitter coil, which couples at frequencies f1 and f2 to two receiver coils, each with a capacitor, rectifier and load." loading="lazy" decoding="async" width="640" height="400"></a>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/11344946">Stepless Frequency Regulation for High Power Load-Independent Wireless Power Transfer with LCC Compensation</a></h3>
+          <p class="pub-authors"><span class="self">Eli Underwood</span>, <span>Hui Wang</span>, <span>Stefan M. Goetz</span></p>
+          <p class="pub-venue">IEEE Transportation Electrification Conference and Expo, Asia-Pacific (ITEC Asia-Pacific), 2025</p>
+          
+          
+          <p class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/11344946">Paper</a></p>
+          
+        </div>
+      </article></div>
     </section>
 
     <section id="honors" aria-labelledby="honors-h" hidden>
