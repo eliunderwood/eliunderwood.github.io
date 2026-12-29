@@ -64,7 +64,7 @@ window.PUBLICATIONS = [
     id: "rspd",
     title: "Rethinking Perceptual Similarity for Remote Sensing: Multi-Layer Attention Scoring and Human Preference Benchmarking",
     authors: ["Eli Underwood", "Marc Bosch", "Neil Joshi", "Jeffrey Wen", "Myron Brown"],
-    venue: "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2027 (accepted)",
+    venue: "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2027",
     teaser: {
       image: "assets/teasers/rspd.jpg",
       alt: "A reference satellite image and a candidate with a tower inserted. Below, a row of seven heatmaps labelled layerwise perceptual distance, one for each RemoteCLIP layer RSPD compares (0, 1, 2, 3, 4, 8 and 9), shows where the two images' features disagree, patch by patch; lines from all seven layers join into a single RSPD score.",
