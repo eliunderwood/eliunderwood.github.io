@@ -52,7 +52,7 @@ window.PUBLICATIONS = [
     authors: ["Eli Underwood", "Nicolas Rondan", "Angel V. Peterchev", "J. Matias Di Martino"],
     venue: "arXiv preprint, 2026",
     teaser: {
-      image: "assets/teasers/rigid-morphable.png",
+      image: "assets/teasers/rigid-morphable.png?v=2",
       alt: "A partial face scan (orange), the morphed template completing the head (blue), and the scan aligned to it.",
     },
     links: {
